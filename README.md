@@ -90,4 +90,3 @@
   <li>Layout adaptado para desktop, tablet e telas menores (<code>980px</code>, <code>760px</code> e <code>390px</code>).</li>
   <li>Escapa caracteres HTML (<code>escapeHTML</code>) antes de exibir textos inseridos pelo usuário.</li>
 </ul>
-```[cite: 4, 5, 6]
